@@ -43,7 +43,7 @@ Get from clone to running app in a few commands:
 
 ```bash
 git clone https://github.com/vybenetwork/solana-balances-api.git
-cd solana-wallet-balances-api
+cd solana-balances-api
 npm install
 cp .env.example .env
 # Edit .env: set VYBE_DATA_API_KEY (required)
@@ -157,7 +157,7 @@ All Vybe requests use a shared client (`src/api/client.ts`) with timeouts, retri
 
 ```bash
 git clone https://github.com/vybenetwork/solana-balances-api.git
-cd solana-wallet-balances-api
+cd solana-balances-api
 ```
 
 ### 2. Install dependencies
@@ -186,7 +186,7 @@ Then open **http://localhost:3001**. Paste a wallet address and load balances to
 ## Project Structure
 
 ```text
-solana-wallet-balances-api/
+solana-balances-api/
 ├── .env.example           # Copy to .env — VYBE_DATA_API_KEY, optional HELIUS / RPC / proxy
 ├── package.json
 ├── README.md
