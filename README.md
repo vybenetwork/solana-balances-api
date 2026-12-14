@@ -15,7 +15,7 @@
 
 It includes a production-ready Node.js backend and a modern frontend that integrate Vybe’s wallet token-balance, token details, wallet PnL, and top-traders endpoints—explore holdings tables, USD allocation charts, streaming enrichment, and related wallet PnL context.
 
-Try the live demo: [`https://solana-balances-api.vybenetwork.com`](https://solana-balances-api.vybenetwork.com?utm_source=balances-api-readme&utm_medium=referral)
+Try the live demo: [https://solana-balances-api.vybenetwork.com](https://solana-balances-api.vybenetwork.com?utm_source=balances-api-readme&utm_medium=referral)
 
 ![Solana Balances API app](screenshots/solana-wallet-balances-api-app-demo.jpg)
 
@@ -66,7 +66,7 @@ Then open **http://localhost:3001**, paste a Solana wallet address, and load bal
 | `HTTP_PROXY_POOL_SIZE` | No | Rotating proxy slot count | `10` |
 | `HTTP_PROXY_WARMUP` | No | Warm Jupiter/pump.fun at startup | `true` |
 
-Get your API keys at [`https://vybe.fyi/api-pricing`](https://vybe.fyi/api-pricing?utm_source=balances-api-readme&utm_medium=referral).
+Get your API keys at [https://vybe.fyi/api-pricing](https://vybe.fyi/api-pricing?utm_source=balances-api-readme&utm_medium=referral).
 
 ---
 
